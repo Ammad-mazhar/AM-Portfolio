@@ -93,4 +93,15 @@ export const projects = [
     image: '/projects/allied-home-comfort.jpg',
     link: 'https://alliedhomecomfort.netlify.app/',
   },
+  {
+    sheet: '10',
+    status: 'Live',
+    title: 'Home Running Costs',
+    description:
+      'My own product: 23 free UK home energy calculators and guides, kept up to date with Ofgem price cap and heating oil data.',
+    tags: ['Next.js', 'TypeScript', 'Cloudflare', 'SEO'],
+    stack: 'Next.js',
+    image: '/projects/home-running-costs.jpg',
+    link: 'https://homerunningcosts.com/',
+  },
 ];
